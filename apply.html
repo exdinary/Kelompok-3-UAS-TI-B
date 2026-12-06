@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apply | nanananaga.ent</title>
+<link rel="stylesheet" href="style-audition.css">
+</head>
+<body class="aud" data-page="apply">
+<header class="atop">
+  <a href="index.html">  <img class="corner" src="https://drive.google.com/thumbnail?id=1VJfQbGZ6ntIe2PvLhhS0ARlrMObCP-zZ&sz=w1000" alt="Logo">
+</a>
+</header>
+<main class="stage">
+  <div class="glass">
+    <h2>Apply</h2>
+    <small>All sections must be filled in to continue.</small>
+    <form id="applyForm" novalidate>
+      <label for="email">Email Address</label>
+      <input type="email" id="email"><div class="err"></div>
+
+      <label for="nama">Full Name</label>
+      <input type="text" id="nama"><div class="err"></div>
+
+      <label>Date of Birth</label>
+      <div class="tgl"><select id="tgl"></select><select id="bln"></select><select id="thn"></select></div>
+      <div class="err" id="errDob"></div>
+
+      <label for="negara">Country / Region</label>
+      <input type="text" id="negara"><div class="err"></div>
+
+      <label for="foto">Self Portrait (.png)</label>
+      <input type="file" id="foto" accept=".png"><div class="err"></div>
+
+      <label for="video">Video Submission (.mp4, can attach more than one file)</label>
+      <input type="file" id="video" accept=".mp4" multiple><div class="err"></div>
+
+      <label for="hp">Phone Number</label>
+      <input type="text" id="hp"><div class="err"></div>
+
+      <label for="gender">Gender</label>
+      <select id="gender"><option value="">Choose one</option><option>Woman</option><option>Men</option></select><div class="err"></div>
+
+      <label for="sosmed">Social Media (link)</label>
+      <input type="text" id="sosmed" placeholder="https://instagram.com/yourname"><div class="err"></div>
+
+      <button class="btn" type="submit" style="margin-left:0">Apply</button>
+    </form>
+    <div id="sukses"></div>
+    <small>Applications are open until February 28, 2027.</small>
+  </div>
+</main>
+<div class="bar"><span>nanananaga@gmail.com</span></div>
+<footer>
+  <a href="#">nanananaga entertainment / na4xga</a>
+</footer>
+
+<script src="script-audition.js"></script>
+</body>
+</html>
